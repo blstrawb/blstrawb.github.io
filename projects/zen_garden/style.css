@@ -9,14 +9,13 @@
 @import url(https://fonts.bunny.net/css?family=abril-fatface:400);
 
 body {
-  background-color: lavender;
   font-family: 'Abril Fatface', display;
   font-size: 13px;
   color: #fff;
 }
 
 body { /* Gradient */
-  background: linear-gradient(90deg, #8ea4b2, #91a3b3);
+  background: radial-gradient(circle at bottom right, #869cab, #566d7d);
   background-attachment:fixed;
 }
 
@@ -69,6 +68,7 @@ body { /* Cursor */
  list-style-type: none;
  display: flex;
  justify-content:center;
+ 
  }
 
  ul li a {
