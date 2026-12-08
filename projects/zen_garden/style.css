@@ -48,6 +48,19 @@ body { /* Cursor */
   a, button {
   cursor: url('images/cursor2.cur'), pointer; }
 
+.menu {
+  list-style-type: none; }
+
+
+.submenu { /* Code for dropdown menu */
+    display: none;
+}
+
+.menu-item:hover .submenu,
+.menu-item:focus-within .submenu {
+    display: block;
+}
+
 #disclaimer {
   text-align: center;
   /* Background image */
@@ -65,7 +78,7 @@ body { /* Cursor */
 }
 
 #utility-nav ul {
- list-style-type: none;
+ list-style-type:none;
  display: flex;
  justify-content:center;
  
@@ -75,5 +88,7 @@ body { /* Cursor */
    display:block;
    margin:14px 16px;
  }
-
+#main-nav ul.menu  {
+  display:flex; 
+  justify-content:center;
 /* ::before = displays before */
