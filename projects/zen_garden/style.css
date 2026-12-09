@@ -63,7 +63,6 @@ body { /* Cursor */
 
 #disclaimer {
   text-align: center;
-  /* Background image */
 
 }
 
@@ -72,23 +71,31 @@ body { /* Cursor */
   justify-content:center;
 }
 
-#skip-link {
-  display:inline-block;
-
-}
 
 #utility-nav ul {
  list-style-type:none;
  display: flex;
- justify-content:center;
- 
+ justify-content:center; 
  }
+
+ #TopBG, .hero-text { 
+ background-image: url("images/ZG-CloudySky.JPG");
+}
 
  ul li a {
    display:block;
    margin:14px 16px;
  }
+
+.hero-image img {
+  display:flex;
+  justify-content:center;
+}
+
+.hero-text h1, p, a {
+  display:flex;
+  justify-content:center;
+}
 #main-nav ul.menu  {
   display:flex; 
   justify-content:center;
-/* ::before = displays before */
