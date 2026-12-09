@@ -95,6 +95,42 @@ body { /* Cursor */
   display:flex;
   justify-content:center;
 }
+
 #main-nav ul.menu  {
   display:flex; 
   justify-content:center;
+}
+
+.card-list {
+display: grid;
+      grid:
+        'NU NU NU' auto
+        'card1       card2       card3' auto
+        'card4       card5       card6' auto
+        / 1fr 1fr 1fr;
+      gap: 1rem;
+      padding: 1rem;
+}
+
+.card-list img {
+  max-width:33%;
+  height: auto;
+} 
+.quick-link-list li {
+  list-style-type:none;
+  display:flex;
+  flex-direction:column;
+}
+.quick-link-list img {
+  width:15%;
+  height:auto; }
+
+.quick-link-list {
+display: grid;
+      grid:
+        'icon1  icon2  icon3' auto
+        'icon4  icon5  icon6' auto
+        'icon7  icon8  icon9' auto
+        'icon10 icon11 .' auto
+        / 1fr 1fr 1fr;
+      padding: 1rem;
