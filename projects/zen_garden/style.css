@@ -9,19 +9,19 @@
 @import url(https://fonts.bunny.net/css?family=abril-fatface:400);
 
 body {
-  font-family: 'Abril Fatface', display;
+  font-family: 'Abril Fatface', display; /*Prioritized list of font names */
   font-size: 13px;
   color: #fff;
 }
 
 body { /* Gradient */
-  background: radial-gradient(circle at bottom right, #869cab, #566d7d);
-  background-attachment:fixed;
+  background: radial-gradient(circle at bottom right, #869cab, #566d7d); /* Dark blue circle in the bottom left that gets lighter as it expands */
+  background-attachment:fixed; /* Gradient stays fixed */
 }
 
 img {
   max-width: 100%;
-  height: auto;
+  height: auto; /* Tells the browser to calculate the element's height based on the size of its content */
   display: block;
 }
 
@@ -49,10 +49,10 @@ body { /* Cursor */
   cursor: url('images/cursor2.cur'), pointer; }
 
 .menu {
-  list-style-type: none; }
+  list-style-type: none; /* Removes default bullets */}
 
 
-.submenu { /* Code for dropdown menu */
+.submenu { /* Code for dropdown menu from lesson calendar */
     display: none;
 }
 
@@ -71,7 +71,6 @@ body { /* Cursor */
   justify-content:center;
 }
 
-
 #utility-nav ul {
  list-style-type:none;
  display: flex;
@@ -84,7 +83,7 @@ body { /* Cursor */
 
  ul li a {
    display:block;
-   margin:14px 16px;
+   margin:14px 16px; /* Top+bottom - Left+right */
  }
 
 .hero-image img {
