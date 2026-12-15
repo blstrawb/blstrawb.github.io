@@ -20,21 +20,40 @@
         cursor: url('images/cursor2.cur'), pointer; }
 
       /* Links */
-     a:link {
-      color: #E39FF6;
-      text-decoration:none;
+      a:link {
+        color: #E39FF6;
+        text-decoration:none;
       }
-     a:visited {
-       color: #b77fc7;
+      a:visited {
+        color: #b77fc7;
       }
-     a:hover {
-       color: #885f94;
+      a:hover {
+        color: #885f94;
       }
 
      /* Classes + IDs */
-     .center-heading {
-       text-align: center; }
+      .center-heading {
+        text-align: center; 
+      }
+     .center-text {
+        text-align: center 
+      }  
 
-       .center-text {
-         text-align: center }
-
+     .card-container {
+        display:grid;
+        grid-template-columns:repeat(3,1fr);
+        gap:20px;
+      }
+      
+      .card {
+        border:5px solid #cea2fd;
+        padding:20px;
+        border-radius:12px;
+      }
+      .card a {
+        margin-top:auto;
+      .card--PHB {
+        background-color:rebeccapurple;
+      }
+      
+            
